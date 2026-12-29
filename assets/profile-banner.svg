@@ -19,8 +19,6 @@
     <animate attributeName="opacity" values="0.1;0.22;0.1" dur="5s" repeatCount="indefinite" />
   </circle>
   <circle cx="720" cy="160" r="95" fill="#a78bfa" opacity="0.12" />
-  <rect x="690" y="27" width="127" height="29" rx="14" fill="#f0f4ff" fill-opacity="0.08" stroke="#9db5ff" stroke-opacity="0.35" />
-  <text x="710" y="47" fill="#c7d2fe" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">2027 · BLUE</text>
   <text x="40" y="62" fill="#f5f7ff" font-family="Arial, sans-serif" font-size="29" font-weight="700">LOGESH M</text>
   <g clip-path="url(#typing)">
     <text x="40" y="105" fill="#a5d8ff" font-family="Arial, sans-serif" font-size="21">Computer Science student · Building software &amp; learning</text>
