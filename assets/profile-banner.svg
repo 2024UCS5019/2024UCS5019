@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-labelledby="title description">
+  <title id="title">Logesh M - animated profile banner</title>
+  <desc id="description">A typing animation introducing a Computer Science student who builds software.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b35" />
+      <stop offset="1" stop-color="#123d42" />
+    </linearGradient>
+    <clipPath id="typing">
+      <rect x="40" y="78" width="0" height="36">
+        <animate attributeName="width" values="0;590;590;0" keyTimes="0;0.38;0.8;1" dur="8s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+  <rect width="860" height="180" rx="22" fill="url(#background)" />
+  <circle cx="780" cy="35" r="72" fill="#22d3ee" opacity="0.09" />
+  <circle cx="720" cy="160" r="95" fill="#34d399" opacity="0.08" />
+  <text x="40" y="62" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="29" font-weight="700">LOGESH M</text>
+  <g clip-path="url(#typing)">
+    <text x="40" y="105" fill="#a5f3fc" font-family="Arial, sans-serif" font-size="21">Computer Science student · Building software &amp; learning</text>
+  </g>
+  <rect x="635" y="82" width="3" height="27" rx="1" fill="#34d399">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite" />
+  </rect>
+</svg>
